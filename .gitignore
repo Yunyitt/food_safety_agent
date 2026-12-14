@@ -1,0 +1,35 @@
+# ===== 环境与密钥（绝不上传真实配置） =====
+.env
+*.env
+!.env.example
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+
+# ===== 个人数据与运行时数据 =====
+UI/user_data.json
+UI/user_data.json.orig
+UI/user_foods.local.json
+.memory/
+*.log
+*.db
+
+# ===== IDE / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== 压缩包与临时文件 =====
+*.zip
+*.rar
+*.tmp
